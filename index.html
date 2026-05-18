@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lino Shop | Bijoux Artisanaux</title>
+  <meta name="description" content="Lano Shop - Découvrez notre collection exclusive de bijoux artisanaux. Élégance, qualité et savoir-faire unique." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Passer au contenu principal</a>
+
+  <!-- HEADER -->
+  <header class="site-header" id="header" role="banner">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="logo">
+          <div class="logo-box">
+            <span class="logo-letter">L</span>
+          </div>
+          <div>
+            <span class="logo-text">Lino Shop</span>
+            <p class="logo-sub">Bijoux Artisanaux</p>
+          </div>
+        </a>
+        <nav class="nav-desktop">
+          <a href="#accueil" class="nav-link">Accueil</a>
+          <a href="#collection" class="nav-link">Collection</a>
+          <a href="#about" class="nav-link">À propos</a>
+          <a href="#contact" class="nav-link">Contact</a>
+          <a href="https://wa.me/24102054928?text=Bonjour%20Lino%20Shop%2C%20je%20souhaite%20commander%20un%20bijou" target="_blank" rel="noopener" class="btn btn-primary wa-pulse">
+            <i class="fab fa-whatsapp"></i> Commander
+          </a>
+        </nav>
+        <button class="hamburger" id="menu-btn" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="mobile-nav">
+      <div class="container">
+        <div class="mobile-nav-inner">
+          <a href="#accueil">Accueil</a>
+          <a href="#collection">Collection</a>
+          <a href="#about">À propos</a>
+          <a href="#contact">Contact</a>
+          <a href="https://wa.me/24102054928?text=Bonjour%20Lano%20Shop%2C%20je%20souhaite%20commander%20un%20bijou" target="_blank" rel="noopener" class="btn btn-primary mobile-nav-btn">Commander</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- HERO SECTION -->
+    <section id="accueil" class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-blob-1"></div>
+      <div class="hero-blob-2"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content" data-aos="fade-up">
+            <div class="hero-label">
+              <span class="pulse-dot"></span>
+              <span>Collections 2026</span>
+            </div>
+            <h1 class="hero-title">
+              L'élégance<br><span class="hero-highlight">à portée de main</span>
+            </h1>
+            <p class="hero-desc">
+              Découvrez notre collection exclusive de bijoux artisanaux. Chaque pièce est unique, façonnée avec passion et savoir-faire.
+            </p>
+            <div class="hero-buttons">
+              <a href="#collection" class="btn btn-dark">Découvrir <i class="fas fa-arrow-right"></i></a>
+              <a href="https://wa.me/24177474264" target="_blank" class="btn btn-outline-hero wa-pulse">
+                <i class="fab fa-whatsapp"></i> Commander
+              </a>
+            </div>
+            <div class="hero-stats">
+              <div><span>50+</span> Modèles</div>
+              <div><span>100%</span> Artisanal</div>
+              <div><span>Livraison</span> Offerte</div>
+            </div>
+          </div>
+          <div class="hero-image" data-aos="fade-left" data-aos-delay="200">
+            <div class="hero-img-wrapper">
+              <img src="image/1.jpg" alt="Lano Shop - Bijou élégant" id="hero-img" />
+              <div class="hero-img-overlay"></div>
+            </div>
+            <div class="floating-badge">
+              <i class="fas fa-gem"></i> Pièces Uniques
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLLECTION SECTION -->
+    <section id="collection" class="collection">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <p class="section-label">Notre Collection</p>
+          <h2 class="section-title">Bijoux <span class="text-gold">Artisanaux</span></h2>
+          <p class="section-desc">Découvrez nos 17 modèles uniques, chacun racontant une histoire d'élégance et de raffinement.</p>
+        </div>
+
+        <div class="collection-filters" data-aos="fade-up">
+          <button class="filter-btn active" data-filter="all">Tous</button>
+          <button class="filter-btn" data-filter="collier">Colliers</button>
+          <button class="filter-btn" data-filter="bague">Bagues</button>
+          <button class="filter-btn" data-filter="boucle">Boucles d'oreilles</button>
+          <button class="filter-btn" data-filter="bracelet">Bracelets</button>
+        </div>
+
+        <div class="collection-grid" id="collection-grid">
+          <!-- Les 17 produits seront générés par JavaScript -->
+        </div>
+
+        <div class="collection-cta" data-aos="fade-up">
+          <a href="https://wa.me/24102054928?text=Bonjour%20Lino%20Shop%2C%20je%20souhaite%20voir%20toute%20votre%20collection" target="_blank" class="btn btn-primary btn-large wa-pulse">
+            <i class="fab fa-whatsapp"></i> Voir toute la collection sur WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image" data-aos="fade-right">
+            <div class="about-img-wrapper">
+              <img src="image/9.jpg" alt="Artisanat bijoux Lano Shop" />
+              <div class="about-img-overlay"></div>
+            </div>
+            <div class="about-badge">
+              <i class="fas fa-hand-sparkles"></i> Fait main avec passion
+            </div>
+          </div>
+          <div class="about-content" data-aos="fade-left">
+            <p class="section-label">Notre Histoire</p>
+            <h2 class="about-title">L'art de la <span class="text-gold">bijouterie fine</span></h2>
+            <p class="about-desc">Chez Lino Shop, chaque bijou est une œuvre d'art unique. Nous sélectionnons les meilleurs matériaux pour créer des pièces qui traversent le temps.</p>
+            <div class="about-features">
+              <div class="about-feature">
+                <i class="fas fa-gem"></i>
+                <div>
+                  <h4>Pierres précieuses</h4>
+                  <p>Authentiques et soigneusement sélectionnées</p>
+                </div>
+              </div>
+              <div class="about-feature">
+                <i class="fas fa-hand-sparkles"></i>
+                <div>
+                  <h4>Fait main</h4>
+                  <p>Chaque pièce est façonnée avec amour</p>
+                </div>
+              </div>
+              <div class="about-feature">
+                <i class="fas fa-truck"></i>
+                <div>
+                  <h4>Livraison rapide</h4>
+                  <p>Partout au Gabon et en Afrique centrale</p>
+                </div>
+              </div>
+            </div>
+            <a href="#contact" class="btn btn-outline-about">En savoir plus →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY US SECTION -->
+    <section class="why-us">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <p class="section-label">Pourquoi nous choisir</p>
+          <h2 class="section-title">L'excellence <span class="text-gold">à chaque détail</span></h2>
+        </div>
+        <div class="why-grid">
+          <div class="why-card" data-aos="fade-up">
+            <div class="why-icon"><i class="fas fa-medal"></i></div>
+            <h3>Qualité Premium</h3>
+            <p>Des matériaux nobles et certifiés pour des bijoux qui durent dans le temps.</p>
+          </div>
+          <div class="why-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="why-icon"><i class="fas fa-paintbrush"></i></div>
+            <h3>Design Unique</h3>
+            <p>Créations originales qui ne ressemblent à aucune autre.</p>
+          </div>
+          <div class="why-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="why-icon"><i class="fas fa-gift"></i></div>
+            <h3>Emballage Cadeau</h3>
+            <p>Un écrin élégant pour chaque commande, prêt à offrir.</p>
+          </div>
+          <div class="why-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="why-icon"><i class="fas fa-headset"></i></div>
+            <h3>Service Client</h3>
+            <p>Une équipe dédiée pour vous conseiller 7j/7.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <p class="section-label">Témoignages</p>
+          <h2 class="section-title">Ce que disent <span class="text-gold">nos clients</span></h2>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card" data-aos="fade-up">
+            <i class="fas fa-quote-left"></i>
+            <p>"Des bijoux magnifiques, la qualité est exceptionnelle. Je recommande vivement Lano Shop !"</p>
+            <div class="testimonial-author">
+              <strong>Marie Claire</strong>
+              <span>Libreville</span>
+            </div>
+          </div>
+          <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+            <i class="fas fa-quote-left"></i>
+            <p>"J'ai commandé un collier pour l'anniversaire de ma femme, elle a adoré ! Merci Lano Shop."</p>
+            <div class="testimonial-author">
+              <strong>David M.</strong>
+              <span>Port-Gentil</span>
+            </div>
+          </div>
+          <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+            <i class="fas fa-quote-left"></i>
+            <p>"Livraison rapide et emballage magnifique. Je suis ravie de mon achat !"</p>
+            <div class="testimonial-author">
+              <strong>Sarah K.</strong>
+              <span>Franceville</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="contact-card" data-aos="fade-up">
+          <div class="contact-dots"></div>
+          <div class="contact-glow"></div>
+          <div class="contact-grid">
+            <div class="contact-info">
+              <p class="contact-label">Contactez-nous</p>
+              <h2 class="contact-title">Une question ?<br>Une commande ?</h2>
+              <p class="contact-desc">Notre équipe est à votre disposition pour vous conseiller et vous aider à trouver la pièce parfaite.</p>
+              <div class="contact-buttons">
+                <a href="https://wa.me/24177474264" target="_blank" class="btn btn-whatsapp wa-pulse">
+                  <i class="fab fa-whatsapp"></i> +24102054928
+                </a>
+                <a href="mailto:lino.shop@gmail.com" class="btn btn-email">
+                  <i class="fas fa-envelope"></i> lino.shop@gmail.com
+                </a>
+              </div>
+              <div class="contact-social">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <span>@lino_shop</span>
+              </div>
+            </div>
+            <div class="contact-form">
+              <h3>Envoyez-nous un message</h3>
+              <form action="https://formsubmit.co/lano.shop@gmail.com" method="POST">
+                <input type="text" name="nom" placeholder="Votre nom" required>
+                <input type="email" name="email" placeholder="Votre email" required>
+                <input type="tel" name="telephone" placeholder="Votre téléphone">
+                <textarea name="message" rows="4" placeholder="Votre message..." required></textarea>
+                <button type="submit" class="btn btn-primary btn-full">Envoyer <i class="fas fa-paper-plane"></i></button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <div class="footer-logo-box"><span class="footer-logo-letter">L</span></div>
+          <span class="footer-logo-name">Lino Shop</span>
+        </div>
+        <div class="footer-links">
+          <a href="#accueil">Accueil</a>
+          <a href="#collection">Collection</a>
+          <a href="#about">À propos</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <p class="footer-copy">© 2026 Lino Shop — Tous droits réservés</p>
+        <p class="footer-tagline">Élégance · Qualité · Savoir-faire</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
